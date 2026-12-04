@@ -3,7 +3,6 @@ module debouncer (
     input wire btn_in,
     output reg btn_out
 );
-    // Registro de desplazamiento para muestrear la señal
     reg [3:0] shift_reg;
 
     always @(posedge clk) begin

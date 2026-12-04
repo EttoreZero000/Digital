@@ -1,5 +1,5 @@
 module clk_divider #(
-    parameter DIVISOR = 28'd50_000_000 // Para pasar de 100MHz a 1Hz (cambio cada 0.5s)
+    parameter DIVISOR = 28'd50_000_000
 )(
     input wire clk_in,
     input wire rst,

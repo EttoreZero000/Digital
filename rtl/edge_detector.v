@@ -9,6 +9,5 @@ module edge_detector (
         signal_dly <= signal_in;
     end
 
-    // Detecta el flanco de subida (cuando pasa de 0 a 1)
     assign pulse_out = signal_in && !signal_dly;
 endmodule
